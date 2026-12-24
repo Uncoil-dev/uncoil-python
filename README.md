@@ -19,6 +19,8 @@ The SDK source lives in the main repository at [`packages/python-sdk`](https://g
 pip install uncoil-sdk
 ```
 
+Mind the name: `uncoil` on PyPI belongs to someone else's command-line tool. This SDK is `uncoil-sdk`, imported as `import uncoil`.
+
 Requires Python 3.8 or newer. The SDK does not install the model libraries it traces. Add the extras you use, for example `pip install 'uncoil-sdk[openai]'`.
 
 ## Send your first trace
@@ -45,6 +47,8 @@ Requires Python 3.8 or newer. The SDK does not install the model libraries it tr
    ```
 
 3. Run your agent once. The trace shows up in the dashboard in seconds.
+
+No trace? Run `uncoil doctor` in the same folder. It checks your key, region and network, then sends a test trace.
 
 If Uncoil is unreachable, the SDK prints one warning and your agent keeps running.
 
