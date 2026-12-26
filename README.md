@@ -41,7 +41,7 @@ Requires Python 3.8 or newer. The SDK does not install the model libraries it tr
 
    client = OpenAI()
    client.chat.completions.create(
-       model="gpt-4o-mini",
+       model="gpt-6-luna",
        messages=[{"role": "user", "content": "Hello"}],
    )
    ```
